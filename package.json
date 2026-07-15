@@ -1,0 +1,7 @@
+{
+  "name": "vuon-oi-sample",
+  "version": "0.1.0",
+  "description": "Repo mau test",
+  "scripts": { "start": "node hello.js" },
+  "license": "MIT"
+}
